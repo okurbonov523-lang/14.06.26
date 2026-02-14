@@ -1,0 +1,4 @@
+C:\Users\murod\Desktop\c#\mox-1\week-1\day-6\obj\Debug\net10.0\day-6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\murod\Desktop\c#\mox-1\week-1\day-6\obj\Debug\net10.0\day-6.AssemblyInfoInputs.cache
+C:\Users\murod\Desktop\c#\mox-1\week-1\day-6\obj\Debug\net10.0\day-6.AssemblyInfo.cs
+C:\Users\murod\Desktop\c#\mox-1\week-1\day-6\obj\Debug\net10.0\day-6.csproj.CoreCompileInputs.cache
